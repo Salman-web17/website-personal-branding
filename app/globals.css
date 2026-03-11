@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fbff;
+  --foreground: #10243a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(to bottom, #f8fbff, #eef5ff);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.section-container {
+  @apply mx-auto w-[92%] max-w-7xl;
+}
+
+.section-title {
+  @apply text-3xl md:text-4xl font-bold text-sky-900;
+}
+
+.section-subtitle {
+  @apply mt-3 max-w-2xl text-slate-600;
+}
+
+.card {
+  @apply rounded-3xl border border-sky-100 bg-white shadow-[0_10px_30px_rgba(14,77,146,0.08)];
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-sky-700 px-6 py-3 font-semibold text-white transition hover:bg-sky-800;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-full border border-sky-200 bg-white px-6 py-3 font-semibold text-sky-800 transition hover:bg-sky-50;
+}
